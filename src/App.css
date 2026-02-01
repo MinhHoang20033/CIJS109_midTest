@@ -1,0 +1,77 @@
+body {
+  background: #192026;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu span {
+  margin: 0 15px;
+  color: #868686;
+}
+
+.search {
+  background: #374151;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  color: white;
+}
+
+/* EXPLORE */
+.sub{
+  color: #868686
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  border-radius: 20px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 60%;
+}
+
+/* NEW RELEASE */
+.list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0 10px;
+}
+
+.card {
+  width: 160px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
